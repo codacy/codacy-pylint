@@ -263,7 +263,8 @@ def runPylintWith(rules, files, cwd, python_version=None, rcfile_path=None):
         '--output-format=parseable',
         '--load-plugins=pylint_django',
         '--disable=django-installed-checker,django-model-checker',
-        '--load-plugins=pylint_flask'] +
+        '--load-plugins=pylint_flask',
+        '--jobs=1'] +
         rcfile_option +
         rules,
         files,
